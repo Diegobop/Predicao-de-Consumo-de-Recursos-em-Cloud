@@ -1,0 +1,22 @@
+# Dados do Google Cluster Data (baixados automaticamente pelo código, ~96 MB)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários do Word
+~$*.docx
